@@ -748,10 +748,10 @@ function BookPage({ onBack }) {
     <section>
       <SubHead title="The Invisible Backpack" onBack={onBack} />
       <div className="book-cover">
-        <img src="/book-cover.jpg" alt="The Invisible Backpack — book cover" onError={(e) => { e.currentTarget.style.display = 'none'; e.currentTarget.nextSibling.style.display = 'grid'; }} />
+        <img src="/book-cover.png" alt="The Invisible Backpack — book cover" onError={(e) => { e.currentTarget.style.display = 'none'; e.currentTarget.nextSibling.style.display = 'grid'; }} />
         <div className="cover-fallback" style={{ display: 'none' }}>
           <span><Icon name="book" size={40} /></span>
-          <small>Add your cover as<br /><code>public/book-cover.jpg</code></small>
+          <small>Add your cover as<br /><code>public/book-cover.png</code></small>
         </div>
       </div>
       <div className="card book-info">
